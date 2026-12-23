@@ -18,7 +18,7 @@ Qtum Core Wallet for Windows, macOS and Linux with QTUM and QRC20 support, staki
 
 ## SHA-256 checksums
 <!-- SHA256-BEGIN -->
-| File | SHA-256 checksum |
+| File | SHA-256 |
 | --- | --- |
 | [`Qtum-core-wallet-v30.4-win-setup.exe`](https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-win-setup.exe) | `b091d53fc58ca068aa64ef01049272c0032e9c5d1d38c78614a16843d50fc1b6` |
 | [`Qtum-core-wallet-v30.4-macos.dmg`](https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-macos.dmg) | `4c3fca43b54e53c2c54d6da160bffa74b25db37e1e75a5e93e83a697f9cb0fc5` |
