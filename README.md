@@ -28,7 +28,7 @@ Qtum Core Wallet for Windows, macOS and Linux with QTUM and QRC20 support, staki
 
 > Qtum Wallet keeps your keys and your coins on your own computer and checks everything against the Qtum blockchain.
 
-## What Qtum Wallet does for you
+## What Qtum Wallet does for you?
 
 Qtum Wallet keeps your keys and your coins on your own computer. The program is a full node, so it downloads and checks the Qtum blockchain, shows your balance from the chain and broadcasts every transaction itself. There is no online account to register and no company holding your funds.
 
