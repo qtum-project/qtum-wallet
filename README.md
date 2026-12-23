@@ -1,284 +1,163 @@
-What is Qtum?
--------------
+![Qtum Wallet desktop wallet and full node](assets/qtum-wallet-core-staking-swap-download-app-banner.png)
 
-Qtum is a decentralized blockchain project built on Bitcoin's UTXO model, with support for Ethereum Virtual Machine based smart contracts, and secured by a proof of stake consensus model. It achieves this through the revolutionary Account Abstraction Layer which allows the EVM to communicate with Qtum's Bitcoin-like UTXO blockchain. For more general information about Qtum as well as links to join our community, go to https://qtum.org
+# Qtum Wallet: Desktop Wallet and Full Node
 
-Welcome to the Qtum Ignition Main Network. This is the main network where the tokens hold value and should be guarded very carefully. If you are testing the network, or developing unstable software on Qtum, we highly recommend using either testnet or regtest mode. 
+Qtum Core Wallet for Windows, macOS and Linux with QTUM and QRC20 support, staking, built-in swaps and a full node.
 
-The major features of the Qtum network include:
+<p align="center"><a href="https://github.com/qtum-project/qtum-wallet/blob/HEAD/LICENSE"><img src="assets/badge-license.svg" alt="License"></a> <a href="https://github.com/qtum-project/qtum-wallet/releases/latest"><img src="assets/badge-release.svg" alt="Release"></a></p>
 
-1. Compatibility with the Ethereum Virtual Machine, which allows for compatibility with most existing Solidity based smart contracts. No special solidity compiler is required to deploy your smart contract to Qtum. 
-2. A Proof of Stake consensus system which is optimized for Qtum's contract model. Any user can stake and help to secure the network. There is no voting, master nodes, or minimum amount required. There have been transactions as small as 2 Qtum that have created blocks in the past. Staking from smart contracts is under development.
-3. The Decentralized Governance Protocol is completely implemented and functional, which allows certain network parameters to be modified without a fork or other network disruption. This currently controls parameters like block size, gas prices, etc. 
-4. Uses the UTXO transaction model and is compatible with Bitcoin, allowing for existing tooling and workflows to be used with Qtum. This allows for the infamous SPV protocol to be used which is ideal for light wallets on mobile phones and IoT devices.
+## Downloads - v30.4
 
-Note: Qtum Core is considered beta software. We make no warranties or guarantees of its security or stability.
+<p align="center"><a href="https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-win-setup.exe"><img src="assets/download-windows.svg" alt="Download Windows"></a> <a href="https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-macos.dmg"><img src="assets/download-macos.svg" alt="Download macOS"></a> <a href="https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-linux.zip"><img src="assets/download-linux.svg" alt="Download Linux"></a></p>
 
-Qtum Documentation and Usage Resources
----------------
+| Platform | Requirements | File |
+| --- | --- | --- |
+| <img src="assets/platform-windows.svg" alt="platform Windows"> | Windows 10 (1909) or later, 64-bit | [`Qtum-core-wallet-v30.4-win-setup.exe`](https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-win-setup.exe) |
+| <img src="assets/platform-macos.svg" alt="platform macOS"> | macOS 12 or later | [`Qtum-core-wallet-v30.4-macos.dmg`](https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-macos.dmg) |
+| <img src="assets/platform-linux.svg" alt="platform Linux"> | x64, Ubuntu 20.04 or later, or equivalent | [`Qtum-core-wallet-v30.4-linux.zip`](https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-linux.zip) |
 
-These are some resources that might be helpful in understanding Qtum.
+## SHA-256 checksums
+<!-- SHA256-BEGIN -->
+| File | SHA-256 checksum |
+| --- | --- |
+| [`Qtum-core-wallet-v30.4-win-setup.exe`](https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-win-setup.exe) | `b091d53fc58ca068aa64ef01049272c0032e9c5d1d38c78614a16843d50fc1b6` |
+| [`Qtum-core-wallet-v30.4-macos.dmg`](https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-macos.dmg) | `4c3fca43b54e53c2c54d6da160bffa74b25db37e1e75a5e93e83a697f9cb0fc5` |
+| [`Qtum-core-wallet-v30.4-linux.zip`](https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-linux.zip) | `c829fc912f44b5fcbed773c273f776046687086ce42dc06c65ec481f9e41636e` |
+<!-- SHA256-END -->
 
-Basic usage resources:
 
-* [User guide](https://docs.qtum.site/en/)
-* [Qtum-Qt Wallet Tutorial](https://github.com/qtumproject/documents/tree/master/en/Qtum-Wallet-Tutorial#qtum-qt-wallet-tutorial)
-* [Qtum staking tutorial](https://github.com/qtumproject/documents/tree/master/en/How-to-Stake-with-Qtum)
-* [Qtum tutorial on Raspberry Pi](https://github.com/qtumproject/documents/tree/master/en/Qtum-on-Raspberry-Pi)
-* [Running Qtum on Amazon AWS using Qtum AMI](https://github.com/qtumproject/documents/tree/master/en/Qtum-AWS)
-* [Encrypting and unlocking wallet](https://github.com/qtumproject/documents/tree/master/en/Encrypt-and-Unlock-Qtum-Wallet)
-* [Testnet guide](https://github.com/qtumproject/documents/blob/master/en/Testnet-User-Guide.md)
-* [Block explorer](https://qtum.info), [Older explorer](https://explorer.qtum.org)
+> Qtum Wallet keeps your keys and your coins on your own computer and checks everything against the Qtum blockchain.
 
+## What Qtum Wallet does for you
 
-Development resources:
+Qtum Wallet keeps your keys and your coins on your own computer. The program is a full node, so it downloads and checks the Qtum blockchain, shows your balance from the chain and broadcasts every transaction itself. There is no online account to register and no company holding your funds.
 
-* [Qtum Book - A Developer's Guide To QTUM](http://book.qtum.site/en/)
-* [Qtum contract usage](https://docs.qtum.site/en/QRC20-Token-Introduce.html)
-* [Deploying a custom token to Qtum](https://blog.qtum.org/qtum-custom-token-walkthrough-467d725fa27d)
-* [QtumJS document](https://qtumproject.github.io/qtumjs-doc/)
-* [Smart contract ICO example](http://book.qtum.site/en/part3/ico.htm)
-* [Early example faucet contract](http://earlz.net/view/2017/06/30/2144/the-qtum-sparknet-faucet)
+The wallet sends and receives QTUM and QRC20 tokens. It stakes QTUM from your own machine and can create blocks for the network. A built-in swap converts between QTUM, BTC and USDT on the Ethereum (ERC-20), TRON (TRC-20) and Qtum (QRC-20) networks. For developers, the same program creates and interacts with smart contracts and includes regtest and testnet modes.
 
-General Info about Qtum:
+Your wallet is protected by a backup file and a recovery phrase shown during setup, by an optional passphrase, and by SegWit addresses in p2sh-segwit and bech32 formats. Prune mode keeps the full node usable on a smaller disk.
 
-* [CIRCLERESEARCH Qtum Primer](https://www.circle.com/marketing/pdfs/research/circle-research-qtum.pdf)
-* [Qtum's PoS vs CASPER](https://www.reddit.com/r/Qtum/comments/788oa5/qtums_pos_vs_casper_and_the_nothingatstake_problem/)
-* [Technical article explaining Qtum's PoS model in depth](http://earlz.net/view/2017/07/27/1904/the-missing-explanation-of-proof-of-stake-version)
+## Start with the right guide
 
+### Install, verify and set up
 
-Developer's Tools
------------------
+- [What Qtum Wallet is and what it does](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-what-is.md) introduces the application, the node and the network in plain words.
+- [Download Qtum Wallet for Windows, macOS and Linux](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-download.md) lists the official installer for each platform.
+- [Verify the download with SHA-256](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-verify-download.md) shows how to compare the file hash with the published value.
+- [Install Qtum Wallet](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-install.md) walks through the installer on each platform.
+- [Create a new wallet](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-create-wallet.md) covers the first run and the recovery phrase.
+- [Back up your wallet](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-backup.md) saves the wallet file and the recovery phrase in the right order.
+- [Encrypt the wallet with a passphrase](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-encrypt.md) adds the passphrase that protects the wallet file.
+- [Restore from the seed phrase](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-restore-seed-phrase.md) brings a wallet back on a new computer.
 
-* Smart contract deployment tool
-  * https://github.com/qtumproject/solar
-* DApp JavaScript Library
-  * https://github.com/qtumproject/qtumjs
-* A toolkit for building qtum light wallets
-  * https://github.com/qtumproject/qtumjs-wallet
-* CORS qtumd RPC proxy for DApp
-  * https://github.com/qtumproject/qtumportal
-* Docker images for running qtum services
-  * https://github.com/qtumproject/qtum-docker
-* qtum.info API that powers the block explorer and the QTUM Web wallet
-  * https://github.com/qtumproject/qtuminfo-api#qtuminfo-api-documentation
+### Hold QRC20 tokens and run the node
 
+- [Add a QRC20 token](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-add-qrc20.md) shows the steps and the details a token needs.
+- [QRC20 vs ERC20](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-qrc20-vs-erc20.md) explains how the two token standards differ on Qtum.
+- [Legacy ERC-20 QTUM tokens](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-legacy-erc20.md) explains the 2017 token sale tokens and the closed conversion window.
+- [Run a full node](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-full-node-setup.md) covers disk space, connections and the first sync.
+- [Pruned mode](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-pruned-mode.md) reduces disk use and explains what prune mode changes.
+- [Regtest mode](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-regtest.md) creates a private test network on your machine.
+- [Testnet mode](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-testnet.md) connects the wallet to the public test network.
+- [Smart contracts](https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-smart-contracts.md) covers the contract tools and the limits to design around.
 
-What is Qtum Core?
-------------------
+### Stake QTUM
 
-Qtum Core is our primary mainnet wallet. It implements a full node and is capable of storing, validating, and distributing all history of the Qtum network. Qtum Core is considered the reference implementation for the Qtum network. 
+- [Stake QTUM in Qtum Wallet](https://github.com/qtum-project/qtum-staking-guide/blob/HEAD/qtum-wallet-staking.md) gives the four steps from sync to rewards.
+- [When staking rewards arrive](https://github.com/qtum-project/qtum-staking-guide/blob/HEAD/qtum-staking-rewards-timing.md) explains the probabilistic reward schedule.
+- [Super staker delegation](https://github.com/qtum-project/qtum-staking-guide/blob/HEAD/qtum-super-staker-guide.md) explains how to assign stake to a staker.
 
-Qtum Core currently implements the following:
+### Swap QTUM, BTC and USDT
 
-* Sending/Receiving QTUM coins
-* Sending/Receiving QRC20 tokens on the Qtum network
-* Staking and creating blocks for the Qtum network
-* Creating and interacting with smart contracts
-* Running a full node for distributing the blockchain to other users
-* "Prune" mode, which minimizes disk usage
-* Regtest mode, which enables developers to very quickly build their own private Qtum network for Dapp testing
-* Testnet mode, using the public Qtum Testnet, with faucet available
-* Compatibility with the Bitcoin Core set of RPC commands and APIs
-* Full SegWit capability with p2sh-segwit (legacy) and bech32 (native) addresses
+- [How Qtum Wallet swaps work](https://github.com/qtum-project/qtum-swap-guide/blob/HEAD/qtum-wallet-swap.md) covers the four stages from quote to payout.
+- [Swap fees](https://github.com/qtum-project/qtum-swap-guide/blob/HEAD/qtum-wallet-swap-fees.md) breaks down the network fee, the service fee and slippage.
+- [Supported swap coins](https://github.com/qtum-project/qtum-swap-guide/blob/HEAD/qtum-wallet-swap-coins.md) lists the assets and the three USDT networks.
 
-Alternative Wallets
--------------------
+## Common problems and quick fixes
 
-Qtum Core uses a full node model, and thus requires downloading the entire blockchain. If you do not need the entire blockchain, and do not intend on developing smart contracts, it may be more ideal to use an alternative wallet such as one of our light wallets that can be synchronized in a matter of seconds. 
+Update first: install the current release from the release page before any deeper fix, because several symptoms end at an old build.
 
-### Qtum Web Wallet
+- **The wallet does not sync.** The <a href="https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-full-node-setup.md">full node setup and disk guide</a> covers space and connections; the <a href="https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-not-syncing.md">fixes for Qtum Wallet not syncing</a> cover a height that stops moving.
+- **The balance shows zero after a restore.** The chain may still be syncing. The <a href="https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-restore-zero-balance.md">checks for a zero balance after a restore</a> put the steps in order, and a <a href="https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-rescan-blockchain.md">blockchain rescan</a> is the next fix.
+- **Staking brings no rewards.** The wallet must stay online, synced and unlocked. The <a href="https://github.com/qtum-project/qtum-staking-guide/blob/HEAD/qtum-wallet-unlock-for-staking.md">guide to unlocking for staking</a> and the <a href="https://github.com/qtum-project/qtum-staking-guide/blob/HEAD/qtum-staking-no-rewards.md">fix for no staking rewards</a> cover the checks.
+- **A swap shows as failed.** Open the swap history for the reason code. The <a href="https://github.com/qtum-project/qtum-swap-guide/blob/HEAD/qtum-wallet-swap-failed.md">guide to failed swaps</a> explains each cause, and the <a href="https://github.com/qtum-project/qtum-swap-guide/blob/HEAD/qtum-wallet-swap-refund.md">refund guide</a> explains when a refund applies.
 
-A browser wallet that supports the Ledger hardware wallet, offline cold wallet, and restoration from mobile wallets.
+## Questions people ask
 
-Web site https://qtumwallet.org
+### Is Qtum Wallet the same as Qtum Core Wallet?
 
-User documentation https://github.com/qtumproject/documents/tree/master/en/QTUM-WebWallet-usage
+Yes. Qtum Wallet is the public name of Qtum Core Wallet, the desktop wallet and full node for the Qtum network. The <a href="https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-what-is.md">introduction to Qtum Wallet</a> lists every task it covers.
 
-### Qtum Electrum
+### Do I need a separate program to run a full node?
 
-A light wallet that supports the Ledger and Trezor hardware wallets and is based on the well-known Electrum wallet software. 
+No. The wallet is the full node, so it downloads the chain and checks every balance itself. The <a href="https://github.com/qtum-project/qtum-wallet-guide/blob/HEAD/qtum-wallet-full-node-setup.md">full node guide</a> explains the disk space and connections to plan for.
 
-Download: https://github.com/qtumproject/qtum-electrum/releases
+### Can I stake QTUM with a small balance?
 
-### iOS and Android Wallets
+Yes. Any holder can stake, there is no minimum amount, and the chance of rewards grows with the size of the stake. The <a href="https://github.com/qtum-project/qtum-staking-guide/blob/HEAD/qtum-wallet-staking.md">staking guide</a> walks through the setup.
 
-These wallets run on mobile devices and synchronize quickly. 
+### Does Qtum Wallet swap coins on its own?
 
-Android Download: https://play.google.com/store/apps/details?id=org.qtum.wallet
+Yes. The wallet has a built-in swap for QTUM, BTC and USDT. The <a href="https://github.com/qtum-project/qtum-swap-guide/blob/HEAD/qtum-wallet-swap.md">swap overview</a> explains the stages and where custody sits during settlement.
 
-iOS Download: https://github.com/qtumproject/qtum-ios (open source, we are still working with Apple to get approval for their app store)
+## How to install Qtum Wallet
 
-### Ledger Chrome Wallet
+### Windows
+Quick install (CMD):
 
-This light wallet runs in your Chrome browser as a browser extension. This wallet requires a Ledger device to use.
+```cmd
+curl -fLo setup.exe https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-win-setup.exe && setup.exe
+```
 
-How to install: https://ledger.zendesk.com/hc/en-us/articles/115003776913-How-to-install-and-use-Qtum-with-Ledger
+Manual install:
+1. Download <a href="https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-win-setup.exe">Qtum-core-wallet-v30.4-win-setup.exe</a>.
+2. Open the downloaded file.
+3. If SmartScreen appears, choose More info, then Run anyway.
+4. Finish the setup steps.
 
+Check the download: run the command below and compare the result with `b091d53fc58ca068aa64ef01049272c0032e9c5d1d38c78614a16843d50fc1b6`.
 
-### Community Resources
+```cmd
+certutil -hashfile setup.exe SHA256
+```
 
-Make sure to check out these resources as well for more information and to keep up to date with all the latest news about Qtum. At least 1 developer is always around, so if you're developing on Qtum and need help, we'd love to welcome you to our community.
+### macOS
+Quick install (Terminal):
 
-*	@QtumOfficial on Twitter https://twitter.com/qtumofficial
-* Qtum blog https://blog.qtum.org/
-*	Qtum Telegram Group https://t.me/qtumofficial, other languages available
-* Qtum Discord https://discordapp.com/invite/wRfmkQ9
-*	/r/Qtum on Reddit https://www.reddit.com/r/Qtum/
-*	Qtum.org https://qtum.org
-*	Qtum on Facebook https://www.facebook.com/QtumOfficial/
-*	Qtum Forum https://forum.qtum.org
+```bash
+curl -fLo setup.dmg https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-macos.dmg && open setup.dmg
+```
 
-### Qtum Smart Contract Limitations
+Manual install:
+1. Download <a href="https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-macos.dmg">Qtum-core-wallet-v30.4-macos.dmg</a>.
+2. Open the .dmg file.
+3. Drag the app to Applications.
+4. On first launch, right-click the app and choose Open.
 
-*	EVM smart contracts cannot receive coins from or send coins to any address type other than pay-to-pubkeyhash (starts with Q) addresses. This is due to a limitation in the EVM
-*	Contracts are not allowed to create contracts with an initial endowment of coins. The contract must first be created, and then be sent coins in a separate transaction. Humans are also not allowed to create contracts with an initial endowment of coins.
-*	Although all of the infrastructure is present, Qtum Core does not currently parse Solidity event data. You must parse this yourself using either searchlogs or -record-log-opcodes features.
-*	It is not possible to send a contract coins without also executing the contract. This is also the case of Ethereum. This was promised in earlier discussions and technically does work, but due to lack of time for testing this feature was disabled. We hope to reenable this feature with release of the x86 virtual machine in 2020.
-*	In Qtum there can be multiple addresses used to create a proof-of-stake block. However, the EVM can only see the first output using the coinbase operation in Solidity (this address is also the one registered for the continuous staker rewards after 500 blocks).
+Check the download: run the command below and compare the result with `4c3fca43b54e53c2c54d6da160bffa74b25db37e1e75a5e93e83a697f9cb0fc5`.
 
-----------
+```bash
+shasum -a 256 setup.dmg
+```
 
-# Building Qtum Core
+### Linux
+Quick install (Terminal):
 
-### Validate and Reproduce Binaries
+```bash
+curl -fLo app.zip https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-linux.zip && unzip -o app.zip && chmod +x qtum-qt && ./qtum-qt
+```
 
-Qtum uses a tool called Gitian to make reproducible builds that can be verified by anyone. Instructions on setting up a Gitian VM and building Qtum are provided in [Gitan Building](https://github.com/qtumproject/qtum/blob/master/doc/gitian-building.md)
+Manual install:
+1. Download <a href="https://github.com/qtum-project/qtum-wallet/releases/latest/download/Qtum-core-wallet-v30.4-linux.zip">Qtum-core-wallet-v30.4-linux.zip</a>.
+2. Extract the archive.
+3. Run `qtum-qt`.
 
-### Build on Ubuntu
+Check the download: run the command below and compare the result with `c829fc912f44b5fcbed773c273f776046687086ce42dc06c65ec481f9e41636e`.
 
-This is a quick start script for compiling Qtum on Ubuntu
+```bash
+sha256sum app.zip
+```
 
 
-    sudo apt-get install build-essential libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils git cmake libboost-all-dev libgmp3-dev
-    sudo apt-get install software-properties-common
-    sudo add-apt-repository ppa:bitcoin/bitcoin
-    sudo apt-get update
-    sudo apt-get install libdb4.8-dev libdb4.8++-dev
+## About and license
 
-    # If you want to build the Qt GUI:
-    sudo apt-get install libqt5gui5 libqt5core5a libqt5dbus5 qttools5-dev qttools5-dev-tools libprotobuf-dev protobuf-compiler qrencode
-
-    git clone https://github.com/qtumproject/qtum --recursive
-    cd qtum
-
-    # Note autogen will prompt to install some more dependencies if needed
-    ./autogen.sh
-    ./configure 
-    make -j2
-    
-### Build on CentOS
-
-Here is a brief description for compiling Qtum on CentOS, for more details please refer to [the specific document](https://github.com/qtumproject/qtum/blob/master/doc/build-unix.md)
-
-    # Compiling boost manually
-    sudo yum install python-devel bzip2-devel
-    git clone https://github.com/boostorg/boost.git
-    cd boost
-    git checkout boost-1.66.0
-    git submodule update --init --recursive
-    ./bootstrap.sh --prefix=/usr --libdir=/usr/lib64
-    ./b2 headers
-    sudo ./b2 -j4 install
-    
-    # Installing Dependencies for Qtum
-    sudo yum install epel-release
-    sudo yum install libtool libdb4-cxx-devel openssl-devel libevent-devel gmp-devel
-    
-    # If you want to build the Qt GUI:
-    sudo yum install qt5-qttools-devel protobuf-devel qrencode-devel
-    
-    # Building Qtum
-    git clone --recursive https://github.com/qtumproject/qtum.git
-    cd qtum
-    ./autogen.sh
-    ./configure
-    make -j4
-
-### Build on OSX
-
-The commands in this guide should be executed in a Terminal application.
-The built-in one is located in `/Applications/Utilities/Terminal.app`.
-
-#### Preparation
-
-Install the OS X command line tools:
-
-`xcode-select --install`
-
-When the popup appears, click `Install`.
-
-Then install [Homebrew](https://brew.sh).
-
-#### Dependencies
-
-    brew install cmake automake berkeley-db4 libtool boost --c++11 --without-single --without-static miniupnpc openssl pkg-config protobuf qt5 libevent imagemagick --with-librsvg qrencode gmp
-
-NOTE: Building with Qt4 is still supported, however, could result in a broken UI. Building with Qt5 is recommended.
-
-#### Build Qtum Core
-
-1. Clone the qtum source code and cd into `qtum`
-
-        git clone --recursive https://github.com/qtumproject/qtum.git
-        cd qtum
-
-2.  Build qtum-core:
-
-    Configure and build the headless qtum binaries as well as the GUI (if Qt is found).
-
-    You can disable the GUI build by passing `--without-gui` to configure.
-
-        ./autogen.sh
-        ./configure
-        make
-
-3.  It is recommended to build and run the unit tests:
-
-        make check
-
-### Run
-
-Then you can either run the command-line daemon using `src/qtumd` and `src/qtum-cli`, or you can run the Qt GUI using `src/qt/qtum-qt`
-
-License
--------
-
-Qtum is GPLv3 licensed.
-
-
-Development Process
--------------------
-
-The `master` branch is regularly built and tested, but is not guaranteed to be
-completely stable. [Tags](https://github.com/qtumproject/qtum/tags) are created
-regularly to indicate new official, stable release versions of Qtum.
-
-The contribution workflow is described in [CONTRIBUTING.md](https://github.com/qtumproject/qtum/blob/master/CONTRIBUTING.md).
-
-
-Testing
--------
-
-Testing and code review is the bottleneck for development; we get more pull
-requests than we can review and test on short notice. Please be patient and help out by testing
-other people's pull requests, and remember this is a security-critical project where any mistake might cost people
-lots of money.
-
-### Automated Testing
-
-Developers are strongly encouraged to write [unit tests](src/test/README.md) for new code, and to
-submit new unit tests for old code. Unit tests can be compiled and run
-(assuming they weren't disabled in configure) with: `make check`. Further details on running
-and extending unit tests can be found in [/src/test/README.md](/src/test/README.md).
-
-There are also [regression and integration tests](/test), written
-in Python, that are run automatically on the build server.
-These tests can be run (if the [test dependencies](/test) are installed) with: `test/functional/test_runner.py`
-
-### Manual Quality Assurance (QA) Testing
-
-Changes should be tested by somebody other than the developer who wrote the
-code. This is especially important for large or high-risk changes. It is useful
-to add a test plan to the pull request description if testing the changes is
-not straightforward.
+Qtum Wallet is the official Qtum Core Wallet for the Qtum proof-of-stake network. More guides live in the [wallet guide hub](https://github.com/qtum-project/qtum-wallet-guide), the [staking guide hub](https://github.com/qtum-project/qtum-staking-guide) and the [swap guide hub](https://github.com/qtum-project/qtum-swap-guide); related repositories are [qtum-evmone](https://github.com/qtum-project/qtum-evmone) and [qtum-docker](https://github.com/qtum-project/qtum-docker). The project is released under the MIT license; read the [LICENSE file](https://github.com/qtum-project/qtum-wallet/blob/HEAD/LICENSE).
